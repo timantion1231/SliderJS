@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  font-family: 'Yeseva One', serif;
+  background-color: #131313;
+}
+
+.section_completed {
+  background-color: #131313;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 50px;
+  padding: 40px 20px;
+}
+
+.text_content {
+  flex: 1;
+  max-width: 500px;
+  color: white;
+}
+
+.title_completed {
+  font-size: 27px;
+  line-height: 37px;
+  letter-spacing: -0.07em;
+  color: #E3B873;
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+  position: relative;
+}
+
+.title_completed::after {
+  content: '';
+  position: absolute;
+  width: 90px;
+  height: 1px;
+  background-color: #E3B873;
+  bottom: -10px;
+  left: 0;
+}
+
+.common_text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  line-height: 27px;
+  color: #FFFFFF;
+  margin: 40px 0 40px 0;
+}
+
+.project_info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 80px;
+}
+
+.info_item h3 {
+  font-size: 18px;
+  line-height: 25px;
+  color: #E3B873;
+  margin: 0 0 10px 0;
+  font-weight: 400;
+}
+
+.description {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  line-height: 21px;
+  color: #FFFFFF;
+  display: block;
+}
+
+.slider_controls {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.arrow {
+  cursor: pointer;
+  width: 40px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow img {
+  width: 100%;
+  height: 100%;
+}
+
+.dots_container {
+  display: flex;
+  gap: 15px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: white;
+}
+
+.slider_section {
+  flex: 1;
+  max-width: 680px;
+}
+
+.project_nav {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 40px;
+  font-size: 14px;
+  line-height: 19px;
+  text-transform: uppercase;
+}
+
+.nav_item {
+  color: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  padding-bottom: 5px;
+}
+
+.nav_item.active {
+  color: #E3B873;
+  border-bottom: 1px solid #E3B873;
+}
+
+.image_slider {
+  width: 100%;
+  height: 480px;
+  position: relative;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.slide.active {
+  opacity: 1;
+}
